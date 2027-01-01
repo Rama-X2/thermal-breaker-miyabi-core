@@ -1,0 +1,20 @@
+# Thermal Breaker Miyabi Core v5.0.0 - Dynamic Properties
+# Retains all verified v4.0.0 thermal/gaming overrides without RAM or profiling overhead
+
+# 1. Disable Dynamic Framerate (Prevent thermal-driven FPS / refresh rate drops)
+ro.vendor.dfps.enable=false
+ro.vendor.smart_dfps.enable=false
+ro.vendor.smart_dfps.disable=true
+ro.surface_flinger.use_smart_display=false
+
+# 2. Disable Android/OEM Framework Thermal Throttling
+vendor.thermal.hw_mode=0
+persist.sys.thermal.mode=0
+persist.vendor.thermal.mode=0
+sys.thermal.engine.enable=0
+debug.thermal.throttle.support=false
+
+# 3. Clean Performance Overrides (No RAM hogging or GPU profiling overhead)
+debug.hwui.fps_divisor=1
+ro.vendor.perf.gputuner.enable=true
+ro.vendor.perf.scroll_opt=true
