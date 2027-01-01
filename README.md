@@ -1,11 +1,11 @@
 # 🌸 Thermal Breaker Miyabi Core
 
-[![Total Downloads](https://img.shields.io/github/downloads/Rama-X2/thermal-breaker-miyabi-core/total?style=flat-square&logo=github&label=Downloads&color=f472b6&labelColor=18181b)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/releases)
-[![Latest Release](https://img.shields.io/github/v/release/Rama-X2/thermal-breaker-miyabi-core?style=flat-square&logo=github&label=Release&color=a855f7&labelColor=18181b)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/releases/latest)
-[![GitHub Stars](https://img.shields.io/github/stars/Rama-X2/thermal-breaker-miyabi-core?style=flat-square&logo=github&label=Stars&color=f59e0b&labelColor=18181b)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/stargazers)
-[![License](https://img.shields.io/github/license/Rama-X2/thermal-breaker-miyabi-core?style=flat-square&label=License&color=10b981&labelColor=18181b)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/blob/main/LICENSE)
-![Android](https://img.shields.io/badge/Android-10--15%2B-3ddc84?style=flat-square&logo=android&logoColor=white&labelColor=18181b)
-![Root Managers](https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-00b0ff?style=flat-square&logo=linux&logoColor=white&labelColor=18181b)
+[![Total Downloads](https://img.shields.io/github/downloads/Rama-X2/thermal-breaker-miyabi-core/total?style=flat-square&logo=github&label=Downloads&color=be185d&labelColor=1f2937)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/releases)
+[![Latest Release](https://img.shields.io/github/v/release/Rama-X2/thermal-breaker-miyabi-core?style=flat-square&logo=github&label=Release&color=6d28d9&labelColor=1f2937)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/Rama-X2/thermal-breaker-miyabi-core?style=flat-square&logo=github&label=Stars&color=b45309&labelColor=1f2937)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/stargazers)
+[![License](https://img.shields.io/github/license/Rama-X2/thermal-breaker-miyabi-core?style=flat-square&label=License&color=047857&labelColor=1f2937)](https://github.com/Rama-X2/thermal-breaker-miyabi-core/blob/main/LICENSE)
+![Android](https://img.shields.io/badge/Android-10--15%2B-15803d?style=flat-square&logo=android&logoColor=white&labelColor=1f2937)
+![Root Managers](https://img.shields.io/badge/Root-Magisk%20%7C%20KSU%20%7C%20APatch-0369a1?style=flat-square&logo=linux&logoColor=white&labelColor=1f2937)
 
 Miyabi Core thermal optimizer focused on reducing aggressive throttling and improving performance stability across all Android devices, chipsets, and ROMs, without disabling hardware safety protections.
 
